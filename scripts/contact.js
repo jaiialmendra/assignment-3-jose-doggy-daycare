@@ -7,6 +7,6 @@ var contactPage = document.getElementById("contact-page");
 
 submitButton.addEventListener("click", function (event) {
     event.preventDefault();
-    contactPage.innerHTML = "<p>Thank you for your message</p>";
+    contactPage.innerHTML = "<p>Thank you for your message!</p>";
     contactPage.getElementsByTagName("p")[0].style.fontSize = "24px";
 });
